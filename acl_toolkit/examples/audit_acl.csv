@@ -1,0 +1,10 @@
+Path,Identity,AccessType,RightsRaw,PermissionNormalized,ObjectType,SourceRunId
+\\nas\share\Finance,DOM\jdupont,Allow,Modify,WRITE,Directory,run_20240101_120000_abc123
+\\nas\share\Finance,DOM\Finance_RW,Allow,Modify,WRITE,Directory,run_20240101_120000_abc123
+\\nas\share\Finance,DOM\Finance_RO,Allow,ReadAndExecute,READ,Directory,run_20240101_120000_abc123
+\\nas\share\Finance,Everyone,Allow,ReadAndExecute,READ,Directory,run_20240101_120000_abc123
+\\nas\share\HR,DOM\HR_RW,Allow,Modify,WRITE,Directory,run_20240101_120000_abc123
+\\nas\share\HR,DOM\HR_RO,Allow,ReadAndExecute,READ,Directory,run_20240101_120000_abc123
+\\nas\share\HR,BUILTIN\Administrators,Allow,FullControl,FULL,Directory,run_20240101_120000_abc123
+\\nas\share\IT,DOM\IT_Admin,Allow,FullControl,FULL,Directory,run_20240101_120000_abc123
+\\nas\share\IT,DOM\IT_Staff,Allow,Modify,WRITE,Directory,run_20240101_120000_abc123

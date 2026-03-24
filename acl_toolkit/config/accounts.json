@@ -1,0 +1,36 @@
+{
+  "IgnoredAccounts": [
+    "BUILTIN\\Administrators",
+    "NT AUTHORITY\\SYSTEM",
+    "CREATOR OWNER",
+    "NT AUTHORITY\\Authenticated Users",
+    "BUILTIN\\Users",
+    "NT AUTHORITY\\Administrators"
+  ],
+  "ServiceAccounts": [
+    "DOM\\svc_backup",
+    "DOM\\svc_sql",
+    "DOM\\svc_app"
+  ],
+  "ServicePatterns": [
+    "^DOM\\\\svc_",
+    "^DOM\\\\sql_",
+    "^DOM\\\\app_",
+    "^DOM\\\\batch_",
+    "^DOM\\\\svc[a-z]+_"
+  ],
+  "GroupPatterns": [
+    ".*_RW$",
+    ".*_RO$",
+    ".*_RWC$",
+    ".*_ROC$"
+  ],
+  "BuiltinAccounts": [
+    "BUILTIN\\Administrators",
+    "NT AUTHORITY\\SYSTEM",
+    "CREATOR OWNER",
+    "BUILTIN\\Users",
+    "BUILTIN\\Backup Operators",
+    "NT AUTHORITY\\Authenticated Users"
+  ]
+}

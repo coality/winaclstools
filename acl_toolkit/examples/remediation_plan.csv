@@ -1,0 +1,12 @@
+Action,Path,Identity,Permission,Approved,Comment
+REMOVE,\\nas\share\Finance,DOM\jdupont,WRITE,TRUE,Not in target
+REMOVE,\\nas\share\Finance,Everyone,READ,TRUE,Not in target
+KEEP,\\nas\share\Finance,DOM\Finance_RW,WRITE,TRUE,Already correct
+KEEP,\\nas\share\Finance,DOM\Finance_RO,READ,TRUE,Already correct
+ADD,\\nas\share\Finance,DOM\Domain Admins,FULL,TRUE,New entry from target
+KEEP,\\nas\share\HR,DOM\HR_RW,WRITE,TRUE,Already correct
+KEEP,\\nas\share\HR,DOM\HR_RO,READ,TRUE,Already correct
+KEEP,\\nas\share\HR,BUILTIN\Administrators,FULL,TRUE,Already correct
+REMOVE,\\nas\share\IT,DOM\IT_Staff,WRITE,TRUE,Replace with WRITE
+ADD,\\nas\share\IT,DOM\IT_Staff,WRITE,TRUE,New permission from target
+KEEP,\\nas\share\IT,DOM\IT_Admin,FULL,TRUE,Already correct

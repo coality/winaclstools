@@ -1,0 +1,27 @@
+{
+  "lastPath": "",
+  "lastOutputDir": "",
+  "defaultOutputDir": "./runs",
+  "classificationPatterns": {
+    "service": [
+      "^DOM\\\\svc_",
+      "^DOM\\\\sql_",
+      "^DOM\\\\app_",
+      "^DOM\\\\batch_",
+      "^NT AUTHORITY\\\\.*"
+    ],
+    "group": [
+      ".*_RW$",
+      ".*_RO$",
+      ".*_ADM$",
+      "^DOM\\\\Domain .*"
+    ],
+    "builtin": [
+      "BUILTIN\\\\Administrators",
+      "BUILTIN\\\\Users",
+      "NT AUTHORITY\\\\SYSTEM",
+      "NT AUTHORITY\\\\Authenticated Users",
+      "CREATOR OWNER"
+    ]
+  }
+}

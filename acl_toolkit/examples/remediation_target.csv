@@ -1,0 +1,9 @@
+Path,Identity,Permission,Apply,Comment
+\\nas\share\Finance,DOM\Finance_RW,WRITE,TRUE,Groupe métier RW
+\\nas\share\Finance,DOM\Finance_RO,READ,TRUE,Groupe métier RO
+\\nas\share\Finance,DOM\Domain Admins,FULL,TRUE,Admins du domaine
+\\nas\share\HR,DOM\HR_RW,WRITE,TRUE,Groupe métier RW
+\\nas\share\HR,DOM\HR_RO,READ,TRUE,Groupe métier RO
+\\nas\share\HR,DOM\Domain Admins,FULL,TRUE,Admins du domaine
+\\nas\share\IT,DOM\IT_Admin,FULL,TRUE,Admins IT
+\\nas\share\IT,DOM\IT_Staff,WRITE,TRUE,Staff IT
